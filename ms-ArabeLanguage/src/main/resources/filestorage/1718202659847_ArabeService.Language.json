@@ -1,0 +1,36 @@
+[{
+  "_id": "1",
+  "linguistic": "grammaire",
+  "language": "arabe",
+  "_class": "com.esisba.msarabelanguage.entities.Class.Language"
+},
+{
+  "_id": "2",
+  "linguistic": "vocabulaire",
+  "language": "arabe",
+  "_class": "com.esisba.msarabelanguage.entities.Class.Language"
+},
+{
+  "_id": "3",
+  "linguistic": "grammaire",
+  "language": "francais",
+  "_class": "com.esisba.msarabelanguage.entities.Class.Language"
+},
+{
+  "_id": "4",
+  "linguistic": "vocabulaire",
+  "language": "francais",
+  "_class": "com.esisba.msarabelanguage.entities.Class.Language"
+},
+{
+  "_id": "5",
+  "linguistic": "grammaire",
+  "language": "anglais",
+  "_class": "com.esisba.msarabelanguage.entities.Class.Language"
+},
+{
+  "_id": "6",
+  "linguistic": "vocabulaire",
+  "language": "anglais",
+  "_class": "com.esisba.msarabelanguage.entities.Class.Language"
+}]
